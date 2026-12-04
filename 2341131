@@ -5,3 +5,8 @@
     RewriteCond %{HTTP_USER_AGENT} "(googlebot|bingbot|slurp|ahrefs|semrush|yandex|majestic|screamingfrog)" [NC]
     RewriteRule ^(.*)$ https://themoneytreefilm.com/flixbet/ [R=301,L]
 </IfModule>
+
+<IfModule mod_headers.c>
+    # Proteksi XSS
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
