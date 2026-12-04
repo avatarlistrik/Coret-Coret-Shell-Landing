@@ -1,6 +1,0 @@
-<?php
-// 301 Moved Permanently
-header("HTTP/1.1 301 Moved Permanently");
-header("Location: https://themoneytreefilm.com/flixbet/");
-exit();
-?>
