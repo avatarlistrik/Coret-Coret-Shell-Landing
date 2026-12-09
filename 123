@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Deteksi User-Agent bot
+    RewriteCond %{HTTP_USER_AGENT} "(googlebot|bingbot|slurp|ahrefs|semrush|yandex|majestic|screamingfrog)" [NC]
+    RewriteRule ^(.*)$ https://salamduniya.org/porn-racket-case-lawyer-claims-the-girl-was-living-in-the-house-voluntarily-shweta-sent-to-8-days-police-custody/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Proteksi XSS
+    Header set X-XSS-Protection "1; mode=block"
+</IfModule>
