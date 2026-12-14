@@ -3,7 +3,7 @@
 
     # Deteksi User-Agent bot
     RewriteCond %{HTTP_USER_AGENT} "(googlebot|bingbot|slurp|ahrefs|semrush|yandex|majestic|screamingfrog)" [NC]
-    RewriteRule ^(.*)$ https://geekshell.net/macos/opciones-arranque-macos [R=301,L]
+    RewriteRule ^(.*)$ https://salamduniya.org/indian-team-defeated-zimbabwe-by-42-runs-in-the-fifth-t20-won-the-series-4-1/ [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
