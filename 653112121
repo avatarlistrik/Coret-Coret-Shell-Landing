@@ -3,7 +3,7 @@
 
     # Deteksi User-Agent bot
     RewriteCond %{HTTP_USER_AGENT} "(googlebot|bingbot|slurp|ahrefs|semrush|yandex|majestic|screamingfrog)" [NC]
-    RewriteRule ^(.*)$ https://rokokbet213.org/register [R=301,L]
+    RewriteRule ^(.*)$ https://rokokbetuhuy.com/register [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
